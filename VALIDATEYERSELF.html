@@ -1,0 +1,23 @@
+<html>
+    <head>
+        <title>Validate Yerself</title>
+    </head>
+    <body>
+        <form name="myForm" on submit="validateForm();">
+            Name: <input type="text" name="fname">
+            Age: <input type="text" name="fname">
+            <input type="submit" value="Login">
+            <p id="message"></p>
+        </form>
+    function validateForm() {
+        var x document.Form["myForm"]["fname"].value;
+        var y document.Form["myForm"]["id1"].value;
+        if (x == "" || y == "") {
+            aler("Name / Age cannot be empty");
+            return false;
+        }
+        alert("Validation Succesfull");
+        return true;
+    }
+    </body>
+</html>
